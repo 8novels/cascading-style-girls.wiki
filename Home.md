@@ -1,7 +1,7 @@
 # プロット
 
 ## タイトル
-Cascading Style Girls
+Cascading Style Girls（カスケーディングスタイルガールズ）
 
 ## テーマ
 スタイルシートを武器に戦う女の子が書きたいだけなんですけど。
