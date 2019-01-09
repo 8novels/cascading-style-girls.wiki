@@ -31,3 +31,11 @@
 ### CSS Flexible Box Layout（適応）
 ### CSS Transitions（時間的推移）
 ### CSS Cascading and Inheritance（連鎖と継承）
+
+## 共通仕様
+
+### CSS Color
+色に関する定義。
+
+### CSS Values and Units
+値と単位に関する定義。
