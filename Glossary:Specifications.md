@@ -7,6 +7,8 @@
 主なプロパティ: background-color, border-style, box-shadow 
 
 ### CSS Conditional Rules（条件付き規則）
+能力の発動に条件を付与することができる能力。  
+主なプロパティ: @document,@media, @supports, @import
 
 ### CSS Transforms（変形）
 対象を回転、拡大縮小、傾斜、移動させる能力。  
