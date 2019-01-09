@@ -10,6 +10,9 @@
 能力の発動に条件を付与することができる能力。  
 主なプロパティ: @document,@media, @supports, @import
 
+### Selectors（選択）
+能力の発動対象を自由に選択することができる能力。
+
 ### CSS Transforms（変形）
 対象を回転、拡大縮小、傾斜、移動させる能力。  
 主なプロパティ: transform: translate, scale, rotate, skew
@@ -24,7 +27,6 @@
 * CSS Fonts Level 3
 * CSS Basic User Interface Level 3
 
-* Selectors Level 3セレクタ
 * CSS Multi-column Layout Level 1
 * CSS Values and Units Level 3
 * CSS Flexible Box Layout Level 1
