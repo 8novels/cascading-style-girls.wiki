@@ -1,8 +1,11 @@
 # 用語集 - 能力一覧
 
-* Backgrounds and Borders（背景と境界）
- - 対象の背景、境界、影を操作する能力。
- - 主なプロパティ: background-color, border-style, box-shadow 
+## 能力一覧
+
+### Backgrounds and Borders（背景と境界）
+
+* 対象の背景、境界、影を操作する能力。
+* 主なプロパティ: background-color, border-style, box-shadow 
 
 
 * CSS Conditional Rules Level 3条件付き規則
