@@ -6,9 +6,6 @@
 対象の背景、境界、影を操作する能力。  
 主なプロパティ: background-color, border-style, box-shadow 
 
-### CSS Flexible Box Layout（適応）
-
-
 ### CSS Conditional Rules（条件付き規則）
 能力の発動に条件を付与することができる能力。  
 主なプロパティ: @document,@media, @supports, @import
@@ -20,7 +17,9 @@
 対象を回転、拡大縮小、傾斜、移動させる能力。  
 主なプロパティ: transform: translate, scale, rotate, skew
 
+### CSS Flexible Box Layout（適応）
 ### CSS Transitions（時間的推移）
+### CSS Cascading and Inheritance（連鎖と継承）
 
 ----
 
