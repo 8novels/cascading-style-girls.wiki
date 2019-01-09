@@ -14,6 +14,8 @@
 対象を回転、拡大縮小、傾斜、移動させる能力。  
 主なプロパティ: transform: translate, scale, rotate, skew
 
+### CSS Transitions（時間的推移）
+
 ----
 
 ## CSS current work & how to participate
@@ -53,7 +55,6 @@
 * CSS Animations Level 1
 * Web Animations
 * CSS Text Level 3
-* CSS Transitions
 * CSS Box Alignment Level 3
 * Selectors Level 4
 * Motion Path Level 1
