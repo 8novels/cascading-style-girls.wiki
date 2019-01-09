@@ -17,6 +17,10 @@
 対象を回転、拡大縮小、傾斜、移動させる能力。  
 主なプロパティ: transform: translate, scale, rotate, skew
 
+### CSS Display（存在）
+対象がどのような形式で表示されるのかを指定できる能力。  
+主なプロパティ: display: block, inline, none
+
 ### CSS Flexible Box Layout（適応）
 ### CSS Transitions（時間的推移）
 ### CSS Cascading and Inheritance（連鎖と継承）
@@ -45,7 +49,6 @@
 * Compositing and Blending Level 1
 * CSS Syntax Level 3
 * CSS Grid Layout Level 1
-* CSS Display Level 3
 * CSS Will Change Level 1
 * Media Queries Level 4
 * Geometry Interfaces Level 1
