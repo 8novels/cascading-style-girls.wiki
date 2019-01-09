@@ -3,12 +3,16 @@
 ## 能力一覧
 
 ### Backgrounds and Borders（背景と境界）
+対象の背景、境界、影を操作する能力。  
+主なプロパティ: background-color, border-style, box-shadow 
 
-* 対象の背景、境界、影を操作する能力。
-* 主なプロパティ: background-color, border-style, box-shadow 
+### CSS Conditional Rules（条件付き規則）
 
+### CSS Transforms（変形）
+対象を回転、拡大縮小、傾斜、移動させる能力。  
+主なプロパティ: transform: translate, scale, rotate, skew
 
-* CSS Conditional Rules Level 3条件付き規則
+----
 
 ## CSS current work & how to participate
 * Media Queries
@@ -47,8 +51,7 @@
 * CSS Animations Level 1
 * Web Animations
 * CSS Text Level 3
-* CSS Transforms Level 1
-* CSS Transitions	WD
+* CSS Transitions
 * CSS Box Alignment Level 3
 * Selectors Level 4
 * Motion Path Level 1
