@@ -6,13 +6,6 @@
 対象の背景、境界、影を操作する能力。  
 主なプロパティ: background-color, border-style, box-shadow 
 
-### CSS Conditional Rules（条件付き規則）
-能力の発動に条件を付与することができる能力。  
-主なプロパティ: @document,@media, @supports, @import
-
-### Selectors（選択）
-能力の発動対象を自由に選択することができる能力。
-
 ### CSS Transforms（変形）
 対象を回転、拡大縮小、傾斜、移動させる能力。  
 主なプロパティ: transform: translate, scale, rotate, skew
@@ -21,13 +14,24 @@
 対象がどのような形式で表示されるのかを指定できる能力。  
 主なプロパティ: display: block, inline, none
 
+### CSS Containment（束縛）
+対象が外界に与える影響を変化させることができる能力。
+
+### CSS Conditional Rules（条件付き規則）
+能力の発動に条件を付与することができる能力。  
+主なプロパティ: @document,@media, @supports, @import
+
+### Selectors（選択）
+能力の発動対象を自由に選択することができる能力。
+
 ### CSS Flexible Box Layout（適応）
 ### CSS Transitions（時間的推移）
 ### CSS Cascading and Inheritance（連鎖と継承）
 
 ----
 
-## CSS current work & how to participate
+## 候補
+
 * Media Queries
 * CSS Style Attributes
 * CSS Fonts Level 3
@@ -55,7 +59,6 @@
 * CSS Cascading and Inheritance Level 4
 * CSS Scroll Snap Level 1
 * CSS Painting API Level 1
-* CSS Containment Level 1
 * CSS Writing Modes Level 4
 
 * CSS Animations Level 1
