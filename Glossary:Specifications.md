@@ -6,6 +6,9 @@
 対象の背景、境界、影を操作する能力。  
 主なプロパティ: background-color, border-style, box-shadow 
 
+### CSS Flexible Box Layout（適応）
+
+
 ### CSS Conditional Rules（条件付き規則）
 能力の発動に条件を付与することができる能力。  
 主なプロパティ: @document,@media, @supports, @import
@@ -29,7 +32,6 @@
 
 * CSS Multi-column Layout Level 1
 * CSS Values and Units Level 3
-* CSS Flexible Box Layout Level 1
 * CSS Cascading and Inheritance Level 3
 * CSS Writing Modes Level 3
 * CSS Counter Styles Level 3
