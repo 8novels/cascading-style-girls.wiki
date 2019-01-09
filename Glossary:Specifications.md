@@ -10,6 +10,10 @@
 対象を回転、拡大縮小、傾斜、移動させる能力。  
 主なプロパティ: transform: translate, scale, rotate, skew
 
+### CSS Box Model（存在領域）
+対象のパーソナル空間を定義できる能力。  
+主なプロパティ: margin, padding
+
 ### CSS Display（存在）
 対象がどのような形式で表示されるのかを指定できる能力。  
 主なプロパティ: display: block, inline, none
