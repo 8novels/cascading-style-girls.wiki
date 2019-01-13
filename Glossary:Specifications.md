@@ -15,7 +15,7 @@
 主なプロパティ: display: block | inline | none
 
 ### CSS Positioned Layout（座標）
-対象の位置を指定できる能力。
+対象の位置を指定できる能力。  
 主なプロパティ: position: static | relative | absolute | fixed, top, right, bottom, left
 
 ### CSS Transforms（変形）
