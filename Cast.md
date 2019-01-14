@@ -13,14 +13,11 @@
 ## ユカリ
 CSS Backgrounds and Borders（背景と境界）能力の適正を持つ。
 
-## 
-CSS Display（存在）能力の適正を持つ。
-
-## 
+## ノゾミ
 CSS Positioned Layout（座標）能力の適正を持つ。
 
 ## 
-CSS Transforms（変形）能力の適正を持つ。
+CSS Display（存在）能力の適正を持つ。
 
 ## 
 CSS Containment（束縛）能力の適正を持つ。
