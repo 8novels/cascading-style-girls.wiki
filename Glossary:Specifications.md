@@ -34,7 +34,7 @@
 
 ### CSS Flexible Box Layout（適応）
 ### CSS Transitions（時間的推移）
-### CSS Cascading and Inheritance（連鎖と継承）
+### CSS Cascading and Inheritance（縦続と継承）
 
 ## 共通仕様
 
