@@ -29,17 +29,19 @@
 能力の発動に条件を付与することができる能力。  
 主なプロパティ: @document, @media, @supports, @import
 
-### Selectors（選択）
-能力の発動対象を自由に選択することができる能力。
-
 ### CSS Flexible Box Layout（適応）
 ### CSS Transitions（時間的推移）
-### CSS Cascading and Inheritance（縦続と継承）
 
 ## 共通仕様
+
+### Selectors
+能力の発動対象。
 
 ### CSS Color
 色に関する定義。
 
 ### CSS Values and Units
 値と単位に関する定義。
+
+### CSS Cascading and Inheritance
+スタイルの縦続接続と継承ルール。
