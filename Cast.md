@@ -25,3 +25,6 @@ CSS Containment（束縛）能力の適正を持つ。
 
 ## 
 CSS Conditional Rules（条件付き規則）能力の適正を持つ。
+
+## ナオ
+エミ達が通う高校の歴史の教師。
