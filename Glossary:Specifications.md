@@ -40,6 +40,10 @@
 ### CSS Color
 色に関する定義。
 
+* 色相 (Hue)
+* 彩度 (Saturation)
+* 明度 (Lightness) 
+
 ### CSS Values and Units
 値と単位に関する定義。
 
