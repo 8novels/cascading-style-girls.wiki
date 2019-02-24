@@ -8,7 +8,7 @@
 
 ### CSS Flexible Box Layout（適応）
 空間を最適化する能力。  
-主なプロパティ: flex-basis, flex-direction, flex-flow, flex-grow, flex-shrink, flex-wrap, order
+主なプロパティ: flex-basis, flex-direction, flex-grow, flex-shrink, flex-wrap, order
 
 ### CSS Transforms（変形）
 対象を回転、拡大縮小、傾斜、移動させる能力。  
