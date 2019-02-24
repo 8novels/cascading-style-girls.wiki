@@ -7,7 +7,7 @@
 主なプロパティ: margin, padding
 
 ### CSS Flexible Box Layout（適応）
-空間を最適化する能力。
+空間を最適化する能力。  
 主なプロパティ: flex-basis, flex-direction, flex-flow, flex-grow, flex-shrink, flex-wrap, order
 
 ### CSS Transforms（変形）
